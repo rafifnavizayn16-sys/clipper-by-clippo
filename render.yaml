@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: clipper-by-clippo
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATA_DIR
+        value: /tmp/clippo-data
